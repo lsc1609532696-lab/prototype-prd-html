@@ -4,6 +4,8 @@
 
 ![示例：会议室预约列表与说明并排](assets/preview.png)
 
+[在线打开完整示例](https://lsc1609532696-lab.github.io/prototype-prd-html/references/example-meeting-room.html)
+
 ## 适合什么场景
 
 - 需要产品、设计、前后端一起评审的功能方案
